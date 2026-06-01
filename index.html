@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="img/calculadora.png" type="image/png">
+    <title>Calculadora</title>
+  </head>
+  <body>
+    <div class="container">
+
+      <div class="display">
+        <input type="text" id="resultado" readonly />
+      </div>
+
+      <div class="botones">
+        <button onclick="operadores('C')" class="operador">C</button>
+        <button onclick="operadores('←')" class="operador">←</button>
+        <button onclick="operadores('%')" class="operador">%</button>
+        <button onclick="operadores('/')" class="operador">/</button>
+        <button onclick="numeros('7')" class="numero">7</button>
+        <button onclick="numeros('8')" class="numero">8</button>
+        <button onclick="numeros('9')" class="numero">9</button>
+        <button onclick="operadores('*')" class="operador">x</button>
+        <button onclick="numeros('4')" class="numero">4</button>
+        <button onclick="numeros('5')" class="numero">5</button>
+        <button onclick="numeros('6')" class="numero">6</button>
+        <button onclick="operadores('-')" class="operador">-</button>
+        <button onclick="numeros('1')" class="numero">1</button>
+        <button onclick="numeros('2')" class="numero">2</button>
+        <button onclick="numeros('3')" class="numero">3</button>
+        <button onclick="operadores('+')" class="operador">+</button>
+        <button onclick="numeros('0')" class="numero">0</button>
+        <button onclick="numeros('.')" class="numero">.</button>
+        <button onclick="operadores('=')" class="operador">=</button>
+      </div>
+    </div>
+
+    <video class="video-fondo" autoplay muted loop playsinline>
+        <source src="video/minecraft-snowy-campfire.3840x2160.mp4" type="video/mp4">
+    </video>
+
+    <script src="app.js"></script>
+  </body>
+</html>
